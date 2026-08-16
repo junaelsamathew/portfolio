@@ -1,0 +1,88 @@
+@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600&display=swap");
+
+:root {
+  --bg-color: #080b13; /* Very dark blue matching the image */
+  --text-main: #ffffff;
+  --text-primary: #a1a1a6;
+  --cyan: #00e5ff;
+  --purple: #8146ff; /* Matching the purple gradient */
+  --pill-bg: rgba(255, 255, 255, 0.03);
+  --pill-border: rgba(255, 255, 255, 0.08);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-main);
+  font-family: "Inter", sans-serif;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.brand-font {
+  font-family: "Outfit", sans-serif;
+}
+
+/* Certifications Section: The CLI Database */
+.cert-row {
+  position: relative;
+  transition: all 0.3s ease;
+}
+.cert-row:hover {
+  background-color: rgba(255, 255, 255, 0.05);
+}
+.cert-action {
+  width: 50px;
+  text-align: right;
+}
+.cert-link-icon {
+  opacity: 0;
+  transform: translateX(-10px);
+  transition: all 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  background-color: #0077b5;
+  border-radius: 4px;
+  box-shadow: 0 4px 10px rgba(0, 119, 181, 0.5);
+}
+.cert-row:hover .cert-link-icon {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.cert-table-container::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+.cert-table-container::-webkit-scrollbar-track {
+  background: #090c10;
+}
+.cert-table-container::-webkit-scrollbar-thumb {
+  background: var(--cyan);
+  border-radius: 4px;
+  border: 4px solid #090c10;
+}
+
+.blink-cursor {
+  animation: blink-cursor 1s step-end infinite;
+}
+@keyframes blink-cursor {
+  50% {
+    opacity: 0;
+  }
+}
