@@ -180,7 +180,7 @@ function App() {
             <a href="#contact">Contact</a>
           </li>
         </ul>
-        <button className="btn-outline">View Resume</button>
+        <button className="btn-outline" onClick={() => window.open('/resume_after_finetuning_version_1.pdf', '_blank')}>View Resume</button>
       </nav>
 
       {/* Hero Section */}
@@ -207,7 +207,7 @@ function App() {
             Turning ideas into functional, engaging web applications.
           </p>
 
-          <button className="btn-gradient brand-font">GET IN TOUCH</button>
+          <button className="btn-gradient brand-font" onClick={() => window.location.href = '#contact'}>GET IN TOUCH</button>
         </div>
 
         <div className="hero-image-wrapper">
@@ -325,8 +325,8 @@ function App() {
             </div>
             <div className="output">
               <p className="social-links">
-                <span className="social-link">github.exe</span>{" "}
-                <span className="social-link">linkedin.exe</span>
+                <a href="https://github.com/junaelsamathew" target="_blank" rel="noopener noreferrer" className="social-link" style={{ textDecoration: 'none', color: 'inherit' }}>github.exe</a>{" "}
+                <a href="https://www.linkedin.com/in/juna-elsa-mathew" target="_blank" rel="noopener noreferrer" className="social-link" style={{ textDecoration: 'none', color: 'inherit' }}>linkedin.exe</a>
               </p>
             </div>
           </div>
@@ -525,7 +525,7 @@ function App() {
             <div className="timeline-dot cyan-dot"></div>
             <div className="glass-card">
               <div className="timeline-date cyan-text">
-                2021 &ndash; PRESENT
+                2023 &ndash; PRESENT
               </div>
               <h3 className="timeline-role">Integrated MCA</h3>
               <div className="timeline-org">
@@ -568,7 +568,7 @@ function App() {
       {/* Certifications Section */}
       <section id="certifications" className="certifications-section">
         <h2 className="section-title">
-          CREDENTIAL <span className="cyan-text">DIRECTORY.</span>
+          MY <span className="cyan-text">CERTIFICATIONS.</span>
         </h2>
         <p className="section-subtitle">
           A secure showcase of my professional certifications and academic
@@ -668,7 +668,7 @@ function App() {
           </div>
 
           <div className="contact-right">
-            <a href="#" className="social-btn github-btn">
+            <a href="https://github.com/junaelsamathew" target="_blank" rel="noopener noreferrer" className="social-btn github-btn">
               <span className="icon">
                 <svg
                   width="24"
@@ -687,7 +687,7 @@ function App() {
               </span>
               GITHUB_NODE
             </a>
-            <a href="#" className="social-btn linkedin-btn">
+            <a href="https://www.linkedin.com/in/juna-elsa-mathew" target="_blank" rel="noopener noreferrer" className="social-btn linkedin-btn">
               <span className="icon">
                 <svg
                   width="24"
