@@ -5,6 +5,7 @@ import jsImagePlaceholder from "./assets/profile.png"; // Fallback image if nece
 import healCareImg from "./assets/healcare.png";
 import srishtiImg from "./assets/srishti.png";
 import anoraImg from "./assets/anora.jpg";
+import busBookingImg from "./assets/bus-booking.jpg";
 
 function App() {
   const projectsContainerRef = useRef(null);
@@ -551,6 +552,32 @@ function App() {
                   <span>React</span>
                   <span>PHP</span>
                   <span>MySQL</span>
+                </div>
+              </div>
+            </div>
+
+            {/* Card 4 */}
+            <div className="project-card purple-glow">
+              <div className="project-image-compartment">
+                <img
+                  src={busBookingImg}
+                  alt="Bus Ticket Booking System"
+                  style={{ width: "100%", height: "100%", objectFit: "cover" }}
+                />
+              </div>
+              <div className="project-content">
+                <h3 className="project-name">Bus Ticket Booking System</h3>
+                <h4 className="project-type">
+                  INTERSTATE BUS COUNTER SYSTEM
+                </h4>
+                <p className="project-summary">
+                  A lightweight desktop application automating interstate bus
+                  counter operations, replacing manual ledgers with a visual
+                  reservation dashboard.
+                </p>
+                <div className="tech-pills">
+                  <span>Java SE</span>
+                  <span>Java AWT</span>
                 </div>
               </div>
             </div>
