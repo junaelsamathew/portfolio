@@ -4,6 +4,7 @@ import profileImg from "./assets/profile.png";
 import jsImagePlaceholder from "./assets/profile.png"; // Fallback image if necessary
 import healCareImg from "./assets/healcare.png";
 import srishtiImg from "./assets/srishti.png";
+import anoraImg from "./assets/anora.jpg";
 
 function App() {
   const projectsContainerRef = useRef(null);
@@ -523,6 +524,33 @@ function App() {
                   <span>Razorpay</span>
                   <span>AJAX</span>
                   <span>HTML/CSS/JS</span>
+                </div>
+              </div>
+            </div>
+
+            {/* Card 3 */}
+            <div className="project-card cyan-glow">
+              <div className="project-image-compartment">
+                <img
+                  src={anoraImg}
+                  alt="Anora Dance Academy Management System"
+                  style={{ width: "100%", height: "100%", objectFit: "cover" }}
+                />
+              </div>
+              <div className="project-content">
+                <h3 className="project-name">Anora</h3>
+                <h4 className="project-type">
+                  DANCE ACADEMY MANAGEMENT SYSTEM
+                </h4>
+                <p className="project-summary">
+                  Anora is a Dance Academy internal management system to manage
+                  students, instructors, batches, attendance, memberships, and
+                  payments.
+                </p>
+                <div className="tech-pills">
+                  <span>React</span>
+                  <span>PHP</span>
+                  <span>MySQL</span>
                 </div>
               </div>
             </div>
